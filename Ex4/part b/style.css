@@ -1,0 +1,13 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.content {
+    background: #ccff00;
+    height: 300px;
+
+   
+    width: clamp(300px, 100%, 800px);
+}
